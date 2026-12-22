@@ -39,9 +39,9 @@ Interface screenshots below use the current built UI with deterministic, non-sec
 | [Completed USD example](https://github.com/deepakA18/gitpay-demo-http/issues/35) | See a GitHub issue reach a confirmed PayPal Sandbox payout |
 | [Completed PYUSD example](https://github.com/deepakA18/gitpay-demo-http/issues/21) | See a qualifying merge reach a confirmed PYUSD devnet wallet payout |
 
-<a href="https://youtu.be/NLSl8LVPmsw">
-  <img src="https://img.youtube.com/vi/NLSl8LVPmsw/maxresdefault.jpg" alt="Watch the Repopay product demo on YouTube" width="800">
-</a>
+[![Watch the Repopay demo on YouTube](https://img.youtube.com/vi/NLSl8LVPmsw/maxresdefault.jpg)](https://youtu.be/NLSl8LVPmsw)
+
+[▶ Watch the demo](https://youtu.be/NLSl8LVPmsw)
 
 ## How it works
 
